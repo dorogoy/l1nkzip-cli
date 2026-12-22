@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/dorogoy/l1nkzip-cli/compare/v0.3.0...v0.3.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump certifi, anyio, idna, Pygments to close 5 Dependabot alerts ([2537c3e](https://github.com/dorogoy/l1nkzip-cli/commit/2537c3e31c45677a8f5853bbb7dfff25f2d3edfd))
+
 ## [0.3.0](https://github.com/dorogoy/l1nkzip-cli/compare/v0.2.0...v0.3.0) (2026-09-27)
 
 
